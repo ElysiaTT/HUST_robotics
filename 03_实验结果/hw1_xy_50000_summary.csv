@@ -1,0 +1,2 @@
+mode,epochs_run,train_size,test_size,device,best_error_mean,best_epoch,checkpoint
+xy,80,50000,5000,cuda,0.04032673314213753,78,/home/codeit/work/hw_work/大作业1/checkpoint_xy_best_50000.pt
