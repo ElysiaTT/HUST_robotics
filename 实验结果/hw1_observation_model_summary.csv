@@ -1,0 +1,3 @@
+mode,epochs,train_size,test_size,device,final_loss,error_mean,error_std,checkpoint
+phi,10,10000,1000,cuda,0.3121426452696323,0.3576042127359016,0.42982134640219344,模型与数据集/大作业1/checkpoint_phi.pt
+xy,10,10000,1000,cuda,0.03172493217512965,0.10001991467109926,0.09050368479484222,模型与数据集/大作业1/checkpoint_xy.pt
